@@ -31,3 +31,9 @@ scripts/gerar-unidades.mjs
 - Térreo com pilotis de 4,5 m; pé-direito de 3,0 m; piso do 15º andar a 46,5 m.
 - Finais 01 (NE) e 04 (NO): tipo B, 3 quartos, 94,5 m². Finais 02 (SE) e 03 (SO): tipo A, 2 quartos, 68,3 m².
 - Finais 01/02 têm a fachada principal a leste (nascente); 03/04 a oeste (poente).
+
+## Publicação (GitHub Pages)
+
+O fluxo `.github/workflows/deploy.yml` compila e publica o site a cada envio para `main`.
+Configuração única no GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+Endereço: https://oasiscompany538-ctrl.github.io/imovel3d-teste/
